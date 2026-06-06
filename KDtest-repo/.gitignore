@@ -1,0 +1,14 @@
+# virtualenv
+.venv/
+venv/
+# python
+__pycache__/
+*.pyc
+# secrets
+.env
+# output รูปที่ generate
+output/
+test_output.jpg
+post.jpg
+# os
+.DS_Store

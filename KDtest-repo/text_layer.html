@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face { font-family:'Kanit'; font-weight:600;
+    src:url(data:font/ttf;base64,__FONT_SEMI__) format('truetype'); }
+  @font-face { font-family:'Kanit'; font-weight:300;
+    src:url(data:font/ttf;base64,__FONT_LIGHT__) format('truetype'); }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:transparent; }
+  .stage { width:1080px; height:1080px; position:relative; font-family:'Kanit'; }
+  .headline { position:absolute; top:675px; left:50%; transform:translateX(-50%);
+              width:800px; text-align:center; font-weight:600;
+              max-height:248px; overflow:hidden; }
+  /* 2 box: เขียว(highlight) 1 บรรทัด / ขาว(title) <=2 บรรทัด, ขนาดเท่ากัน (JS ตั้ง font-size) */
+  .line1 { display:block; color:#c1ff72; overflow-wrap:break-word; }
+  .rest  { display:block; color:#ffffff; overflow-wrap:break-word; margin-top:4px; }
+  .page  { position:absolute; bottom:48px; left:0; right:0; text-align:center;
+           color:#fff; font-weight:300; font-size:26px; letter-spacing:.12em; }
+</style>
+</head>
+<body>
+  <div class="stage">
+    <div class="headline">
+      <span class="line1">__HIGHLIGHT__</span>
+      <span class="rest">__TITLE__</span>
+    </div>
+    <div class="page">__PAGE__</div>
+  </div>
+</body>
+</html>
